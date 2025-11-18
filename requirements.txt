@@ -1,0 +1,36 @@
+# Core Web Scraping and Automation
+beautifulsoup4==4.12.3
+selenium==4.18.1
+requests==2.31.0
+lxml==5.1.0
+
+# Browser Drivers
+webdriver-manager==4.0.1
+undetected-chromedriver==3.5.5
+
+# Data Management
+pandas==2.2.0
+openpyxl==3.1.2
+pyyaml==6.0.1
+
+# AI/LLM Integration
+ollama==0.1.7
+langchain==0.1.6
+langchain-community==0.0.20
+
+# Utilities
+python-dotenv==1.0.1
+colorama==0.4.6
+tqdm==4.66.2
+schedule==1.2.0
+
+# Anti-detection
+fake-useragent==1.4.0
+selenium-stealth==1.0.6
+
+# OCR for CAPTCHA (optional)
+pytesseract==0.3.10
+Pillow==12.0.0
+
+# Logging
+loguru==0.7.2
